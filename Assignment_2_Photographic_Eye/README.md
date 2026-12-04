@@ -6,9 +6,9 @@ A CS156 Second Pipeline project on learning personal portfolio-selection prefere
 
 ![Research pipeline](figures/research_pipeline.png)
 
-- [Notebook submission preview](notebooks/A2_CS156.ipynb) contains the project source and selected aggregate outputs. Cells with restricted outputs retain their source and execution counts. A notebook rendered with saved output cannot restore live models automatically.
+- [Final executed assignment notebook](notebooks/A2_CS156.ipynb) contains the project source and approved public outputs. The authoritative research notebook and private working records are kept separately. Cells with restricted outputs retain their source and execution counts. A notebook rendered with saved output cannot restore live models automatically.
 - [Results](results/) contains aggregate, verified tables, including the 100-photo independent comparison. The underlying run saved 200 native prediction records and 1,300 restoration records privately.
-- [Figures](figures/) contains statistical figures and the six approved photographic figures. The originals, private preview folders and inherited metadata are excluded.
+- [Figures](figures/) contains statistical figures and the six approved photographic figures. The figures exclude inherited metadata and private previews. The public release contains the unchanged original archives, including their GPS and other EXIF metadata.
 - [References and attribution](references.md) lists methods, implementations, and course materials. See notebook Section 11.6 for AI assistance.
 
 ## Reproduce the analysis

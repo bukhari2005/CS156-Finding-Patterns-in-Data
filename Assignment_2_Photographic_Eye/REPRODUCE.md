@@ -2,14 +2,14 @@
 
 ## 1. Choose a notebook and reproduction mode
 
-Open `notebooks/A2_CS156.ipynb` to read the executed assignment and its saved evidence. For an authorized rerun, use the reproduction copy of `A2_CS156.ipynb` at the research repository root. Start the kernel with that root as the working directory.
+Open the [final published assignment notebook](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/blob/main/Assignment_2_Photographic_Eye/notebooks/A2_CS156.ipynb) to read the executed assignment and its approved saved outputs. For an authorized rerun, use the reproduction copy of `A2_CS156.ipynb` at the research repository root. Start the kernel with that root as the working directory.
 
 - **Restore and verify.** Restore the original inputs and saved working records, then use the notebook's verified loading and recovery procedures. This is the intended route for checking the completed results without refitting or rescoring Czechia.
 - **Recompute.** Use an isolated Windows account or home directory and a separate research checkout. Preserve the historical artifacts. Reuse the frozen labels, groups and partitions, then follow notebook Sections 3 to 10 in order: verify inputs, extract features, fit and calibrate the development models, train and evaluate restoration candidates, select with development results, fit and freeze the final procedure, then run the development-only preflights before authorized Czechia evaluation. Newly generated artifact hashes and bindings must describe the new run. This mode has not been independently run end to end.
 
 ## 2. Restore the authorized downloads
 
-The [Assignment 2 release](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/releases/tag/assignment-2-v1.0) provides the approved original photo archives, project inputs and tensor caches. The exact research source bundle and core work-record archive require restricted access from the author because they contain personal information. Both were used for the successful isolated restore. The three original photo ZIPs are separate assets and must keep their original names. Verify public downloads against the release SHA-256 manifest before extraction and obtain checksums for the restricted files from the author.
+The [Assignment 2 release](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/releases/tag/assignment-2-v1.0) provides the approved original photo archives, project inputs and tensor caches. The exact `research-source.bundle` contains a personal commit email address and `work-records.zip` contains private reviews. Authorized readers can request both unchanged files and their SHA-256 checksums directly from the author through the course-approved sharing channel. Both were used for the successful isolated restore. The three original photo ZIPs are separate assets and must keep their original names. Verify public downloads against the release SHA-256 manifest before extraction and obtain checksums for the restricted files from the author.
 
 Use Windows PowerShell with native Git for Windows on PATH. Check that `Get-Command git` resolves a Windows executable and `git --version` succeeds in the same terminal that will start VS Code or Jupyter. From a new directory containing the authorized downloads, use:
 
