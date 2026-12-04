@@ -13,8 +13,8 @@ A CS156 Second Pipeline project on learning personal portfolio-selection prefere
 
 ## Reproduce the analysis
 
-See [REPRODUCE.md](REPRODUCE.md) for the Windows setup, verified recovery path, and prerequisites for a fresh run. The public reproduction downloads are pending publication.
+See [REPRODUCE.md](REPRODUCE.md) for the Windows setup, verified recovery path, and prerequisites for a fresh run. The [reproducibility release](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/releases/tag/assignment-2-v1.0) provides the approved public assets. The exact research source bundle and core work records require restricted access.
 
 ## Status
 
-The development and independent experiments ran, including all final autoencoder fits. Synthetic tests validate software behavior. The genuine recommendation smoke test passed on 4 new eligible originals. The repository link still needs to be established and checked after publication. This folder does not include course PDFs or other students' work.
+The development and independent experiments ran, including all final autoencoder fits. Synthetic tests validate software behavior. The genuine recommendation smoke test passed on 4 new eligible originals. The [executed notebook](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/blob/main/Assignment_2_Photographic_Eye/notebooks/A2_CS156.ipynb) is available in the [Assignment 2 folder](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/tree/main/Assignment_2_Photographic_Eye). This folder does not include course PDFs or other students' work.
