@@ -13,7 +13,7 @@ A CS156 Second Pipeline project on learning personal portfolio-selection prefere
 
 ## Reproduce the analysis
 
-See [REPRODUCE.md](REPRODUCE.md) for the Windows setup, verified recovery path, and prerequisites for a fresh run. The [reproducibility release](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/releases/tag/assignment-2-v1.0) provides the approved public assets. The exact research source bundle and core work records require restricted access.
+See [REPRODUCE.md](REPRODUCE.md) for the Windows setup, verified recovery path, and prerequisites for a fresh run. The [reproducibility release](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/releases/tag/assignment-2-v1.0) provides the approved public assets. Start with [START-HERE.md](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/releases/download/assignment-2-v1.0/START-HERE.md) and [RELEASE_SHA256SUMS](https://github.com/bukhari2005/CS156-Finding-Patterns-in-Data/releases/download/assignment-2-v1.0/RELEASE_SHA256SUMS). The release includes the exact source bundle and core work records for saved-result verification. The four originals used only in the recommendation smoke test are excluded.
 
 ## Status
 
