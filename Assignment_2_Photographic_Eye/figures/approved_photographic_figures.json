@@ -1,0 +1,32 @@
+{
+  "blur_unsharp_pilot.png": {
+    "cell": 206,
+    "reviewed_pixels_preserved": true,
+    "sha256": "c5cdc3dc7622c9625fe0b261383e6b1a3560111ba11613f6b0f1137320044922"
+  },
+  "czechia_error_neighbors.png": {
+    "cell": 283,
+    "reviewed_pixels_preserved": true,
+    "sha256": "d76be429cbc405d4bca4b13a8676f6627b5374db1599c144d84c4f4b75a54a48"
+  },
+  "czechia_top10.png": {
+    "cell": 283,
+    "reviewed_pixels_preserved": true,
+    "sha256": "6172c48f2560090efa9a8661fcf81b1213314ecf7a2ab7b3e121bc62e7ee8c51"
+  },
+  "development_error_gallery.png": {
+    "cell": 193,
+    "reviewed_pixels_preserved": true,
+    "sha256": "c1640cbaddd1a03d3d4869911f375b299f587ce2fac6599d6c243dc513659513"
+  },
+  "development_reconstruction_examples.png": {
+    "cell": 238,
+    "reviewed_pixels_preserved": true,
+    "sha256": "c2f07f8247e4a5f16a8a817ab3bf7e49bdd79a6c3908692fac7abe4aa5d1619f"
+  },
+  "sobel_loss_pilot.png": {
+    "cell": 221,
+    "reviewed_pixels_preserved": true,
+    "sha256": "94b71cae0f41e90eaa7f73368b414c132f3140501b976be3279fac9294fcad51"
+  }
+}
